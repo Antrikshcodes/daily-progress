@@ -4,7 +4,7 @@ Update this file every Sunday. Use honest statuses: Not started / In progress / 
 
 | Period | Milestone | Status | Evidence |
 |---|---|---|---|
-| 24-30 Dec | Python basics + calculator | In progress | [Day 1 log](daily-logs/2026-12/2026-12-24.md), [practice code](Day-01/python_fundamentals.py) |
+| 24-30 Dec | Python basics + calculator | Not started | |
 | 31 Dec-6 Jan | Collections + marks manager | Not started | |
 | 7-13 Jan | Functions/OOP/files + expense tracker | Not started | |
 | 14-23 Jan | DSA/Git + revision | Not started | |
