@@ -53,3 +53,26 @@
 Linux users, permissions, and root privileges (`sudo`, permissions, access control).
 
 > The terminal exercise is assigned but not marked completed until confirmed.
+
+---
+
+## Session 3: Linux Users, Permissions & Root Privileges
+
+**Date:** December 25, 2026  
+**Status:** Lesson covered; quiz completed.
+
+### Topics covered
+- Linux user accounts and the root account.
+- User ID (UID); root's UID is `0`.
+- Elevated privileges with `sudo`.
+- File permission basics: read (`4`), write (`2`), execute (`1`).
+- Numeric permission notation, including `chmod 600` (owner read/write; group and others no access).
+- Viewing permissions with `ls -l`.
+
+### Knowledge check
+- Quiz score: **4/5**
+- Correctly answered: purpose of `sudo`, read permission value, `chmod 600` meaning, and `ls -l`.
+- Review needed: root UID is `0` (not `1000`).
+
+### Next lesson
+Networking Fundamentals: IP and MAC addresses, ports, DNS, TCP vs UDP.
