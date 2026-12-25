@@ -29,3 +29,27 @@
 - Configure an isolated lab network before target exercises.
 
 > This log records only the setup confirmed during this session. The update, tool installation, scan, and target setup are planned—not marked as completed.
+
+---
+
+## Session 2: Linux Fundamentals
+
+**Date:** December 25, 2026  
+**Status:** Lesson completed; terminal practice assigned.
+
+### Topics covered
+- Linux overview and its role in cybersecurity.
+- Linux filesystem hierarchy: `/`, `/home`, `/root`, `/etc`, `/bin`, `/var`, `/tmp`, and `/usr`.
+- Terminal navigation: `pwd`, `ls`, `ls -la`, `cd`, `cd ~`, and `cd ..`.
+- Basic file/directory operations: `mkdir`, `touch`, `cat`, `cp`, `mv`, and `rm`.
+- Assigned a hands-on exercise to create `~/cyber-lab/linux-basics/my-first-note.txt`.
+
+### Knowledge check
+- Quiz score: **3/5**
+- Correctly answered: `pwd`, `mkdir`, and `cd ..` behavior.
+- Review needed: root filesystem (`/`) and configuration directory (`/etc`).
+
+### Next lesson
+Linux users, permissions, and root privileges (`sudo`, permissions, access control).
+
+> The terminal exercise is assigned but not marked completed until confirmed.
