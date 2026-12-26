@@ -76,3 +76,58 @@ Linux users, permissions, and root privileges (`sudo`, permissions, access contr
 
 ### Next lesson
 Networking Fundamentals: IP and MAC addresses, ports, DNS, TCP vs UDP.
+
+---
+
+## Session 4: Networking Fundamentals
+
+**Date:** December 26, 2026  
+**Status:** Lesson covered; quiz completed.
+
+### Topics covered
+- LAN and WAN concepts.
+- IPv4 addresses; private vs public IP addresses and private address ranges.
+- MAC addresses and their role in local link-layer delivery.
+- Ports and common services: FTP, SSH (22), DNS (53), HTTP (80), HTTPS (443), SMTP (25).
+- DNS name resolution.
+- TCP vs UDP and their key characteristics.
+
+### Knowledge check
+- Quiz score: **4/5**
+- Review needed: HTTPS uses port **443**.
+
+### Practical exercises assigned
+- Inspect interfaces with `ip a`.
+- View routes with `ip route`.
+- Inspect MAC addresses with `ip link`.
+- Test DNS using `nslookup example.com`.
+- Test connectivity with ping to `1.1.1.1` and `example.com`.
+
+> These terminal exercises are assigned; completion has not yet been confirmed.
+
+---
+
+## Session 5: Network Tools & Nmap Basics
+
+**Date:** December 26, 2026  
+**Status:** Lesson covered; hands-on practice and quiz pending.
+
+### Topics covered
+- `ping` for connectivity checks and ICMP.
+- `traceroute` for observing network hops.
+- `ss` / `netstat` for inspecting sockets and listening services.
+- Nmap basics: localhost scans, specifying ports with `-p`, service/version detection with `-sV`, and OS detection with `-O`.
+- Nmap port states: open, closed, filtered, and open|filtered.
+- Reminder to scan only systems owned by the learner or explicitly authorized for testing.
+
+### Practical exercises assigned
+- Test connectivity using `ping -c 4 1.1.1.1`.
+- Inspect listening sockets using `ss -tuln`.
+- Check Nmap installation with `nmap --version`.
+- Scan localhost using `nmap 127.0.0.1`.
+- Scan selected localhost ports using `nmap -p 22,80,443 127.0.0.1`.
+
+> Commands are recorded as assigned, not confirmed executed. The Session 5 quiz is still pending.
+
+### Next lesson
+Wireshark & Packet Analysis.
