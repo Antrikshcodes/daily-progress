@@ -82,7 +82,7 @@ Networking Fundamentals: IP and MAC addresses, ports, DNS, TCP vs UDP.
 ## Session 4: Networking Fundamentals
 
 **Date:** December 26, 2026  
-**Status:** Lesson covered; quiz completed.
+**Status:** Lesson and practical exercises completed; quiz completed.
 
 ### Topics covered
 - LAN and WAN concepts.
@@ -96,21 +96,19 @@ Networking Fundamentals: IP and MAC addresses, ports, DNS, TCP vs UDP.
 - Quiz score: **4/5**
 - Review needed: HTTPS uses port **443**.
 
-### Practical exercises assigned
-- Inspect interfaces with `ip a`.
-- View routes with `ip route`.
-- Inspect MAC addresses with `ip link`.
-- Test DNS using `nslookup example.com`.
-- Test connectivity with ping to `1.1.1.1` and `example.com`.
-
-> These terminal exercises are assigned; completion has not yet been confirmed.
+### Practical exercises — Completed
+- Inspected interfaces with `ip a`.
+- Viewed routes with `ip route`.
+- Inspected MAC addresses with `ip link`.
+- Tested DNS using `nslookup example.com`.
+- Tested connectivity to `1.1.1.1` and `example.com` using ping.
 
 ---
 
 ## Session 5: Network Tools & Nmap Basics
 
 **Date:** December 26, 2026  
-**Status:** Lesson covered; hands-on practice and quiz pending.
+**Status:** Lesson and practical exercises completed; quiz pending.
 
 ### Topics covered
 - `ping` for connectivity checks and ICMP.
@@ -120,14 +118,12 @@ Networking Fundamentals: IP and MAC addresses, ports, DNS, TCP vs UDP.
 - Nmap port states: open, closed, filtered, and open|filtered.
 - Reminder to scan only systems owned by the learner or explicitly authorized for testing.
 
-### Practical exercises assigned
-- Test connectivity using `ping -c 4 1.1.1.1`.
-- Inspect listening sockets using `ss -tuln`.
-- Check Nmap installation with `nmap --version`.
-- Scan localhost using `nmap 127.0.0.1`.
-- Scan selected localhost ports using `nmap -p 22,80,443 127.0.0.1`.
-
-> Commands are recorded as assigned, not confirmed executed. The Session 5 quiz is still pending.
+### Practical exercises — Completed
+- Tested connectivity using `ping -c 4 1.1.1.1`.
+- Inspected listening sockets using `ss -tuln`.
+- Checked Nmap installation with `nmap --version`.
+- Scanned localhost using `nmap 127.0.0.1`.
+- Scanned selected localhost ports using `nmap -p 22,80,443 127.0.0.1`.
 
 ### Next lesson
 Wireshark & Packet Analysis.
